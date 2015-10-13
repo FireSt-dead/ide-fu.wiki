@@ -1,0 +1,1 @@
+Options for DI: https://github.com/angular/angular/tree/master/modules/angular2/src/core/di
